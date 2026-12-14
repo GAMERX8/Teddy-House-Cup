@@ -53,6 +53,7 @@ const Navbar = () => {
           <li><NavLink to="/estadisticas" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>Estadísticas</NavLink></li>
           <li><NavLink to="/torneo" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>Torneo</NavLink></li>
           <li><NavLink to="/totm" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>TOTM</NavLink></li>
+          <li><NavLink to="/leyendas" className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`} onClick={() => setIsOpen(false)}>Leyendas</NavLink></li>
 
           <li className="navbar-mobile-actions">
             {settings.mvpVoting && (

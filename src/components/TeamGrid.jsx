@@ -18,7 +18,7 @@ const TeamGrid = () => {
             if (players.length > 0) setLoading(false);
         });
         const unsubscribePlayers = subscribeToPlayers((data) => {
-            setPlayers(data);
+            setPlayers(data.filter(p => !p.leyenda));
             setLoading(false);
         });
 

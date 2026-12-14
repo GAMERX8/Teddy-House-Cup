@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { subscribeToPlayers, subscribeToTeams } from '../services/dataService';
+import legendLogo from '../assets/leyenda_logo.png';
 import '../index.css';
 
 const Jugadores = () => {
@@ -136,13 +137,29 @@ const Jugadores = () => {
 
                                 {/* Header */}
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
-                                    <div>
-                                        <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '2rem', lineHeight: '1', margin: '0 0 0.5rem 0' }}>
-                                            {playerName}
-                                        </h3>
-                                        <p style={{ color: isFantasmas ? '#666' : '#aaa', margin: 0, textTransform: 'uppercase', fontSize: '0.9rem', fontWeight: 'bold' }}>
-                                            {playerPosition}
-                                        </p>
+                                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                                        <div>
+                                            <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '2rem', lineHeight: '1', margin: '0 0 0.5rem 0' }}>
+                                                {playerName}
+                                            </h3>
+                                            <p style={{ color: isFantasmas ? '#666' : '#aaa', margin: 0, textTransform: 'uppercase', fontSize: '0.9rem', fontWeight: 'bold' }}>
+                                                {playerPosition}
+                                            </p>
+                                        </div>
+                                        {Boolean(player.leyenda) && (
+                                            <img
+                                                src={legendLogo}
+                                                alt="Leyenda"
+                                                title="Leyenda retirada"
+                                                style={{
+                                                    width: '38px',
+                                                    height: '46px',
+                                                    objectFit: 'contain',
+                                                    flexShrink: 0,
+                                                    filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.45))'
+                                                }}
+                                            />
+                                        )}
                                     </div>
                                     <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
                                         {teamLogo && (

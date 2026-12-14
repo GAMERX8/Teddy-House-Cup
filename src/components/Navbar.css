@@ -37,7 +37,7 @@
 /* Menu Links */
 .navbar-menu {
   display: flex;
-  gap: var(--spacing-md);
+  gap: 1.5rem;
   list-style: none;
   margin: 0;
   padding: 0;

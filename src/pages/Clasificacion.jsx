@@ -9,7 +9,9 @@ const Clasificacion = () => {
     useEffect(() => {
         const unsubscribe = subscribeToPlayers((data) => {
             // Sort by copasGanadas (descending), then matches (ascending)
-            const sortedPlayers = [...data].sort((a, b) => {
+            const sortedPlayers = data
+                .filter((p) => !p.leyenda)
+                .sort((a, b) => {
                 const copasA = parseInt(a.copasGanadas || 0);
                 const copasB = parseInt(b.copasGanadas || 0);
                 if (copasB !== copasA) return copasB - copasA;

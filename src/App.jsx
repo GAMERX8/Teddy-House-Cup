@@ -13,6 +13,7 @@ import Estadisticas from './pages/Estadisticas';
 import Torneo from './pages/Torneo';
 import Totm from './pages/Totm';
 import Votar from './pages/Votar';
+import Leyendas from './pages/Leyendas';
 
 import WinnerPopup from './components/WinnerPopup';
 import VotingTimer from './components/VotingTimer';
@@ -44,6 +45,7 @@ function App() {
           <Route path="/estadisticas" element={<Estadisticas />} />
           <Route path="/torneo" element={<Torneo />} />
           <Route path="/totm" element={<Totm />} />
+          <Route path="/leyendas" element={<Leyendas />} />
           <Route path="/votar" element={<Votar />} />
         </Routes>
       </div>

@@ -19,7 +19,7 @@ const Estadisticas = () => {
         });
 
         const unsubscribePlayers = subscribeToPlayers((playerData) => {
-            setPlayers(playerData);
+            setPlayers(playerData.filter(p => !p.leyenda));
             playersLoaded = true;
             if (teamsLoaded) setLoading(false);
         });

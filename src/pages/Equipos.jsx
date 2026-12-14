@@ -30,7 +30,7 @@ const Equipos = () => {
         });
 
         const unsubscribePlayers = subscribeToPlayers((playerData) => {
-            setPlayers(playerData.map(standardizePlayer));
+            setPlayers(playerData.filter(p => !p.leyenda).map(standardizePlayer));
             playersLoaded = true;
             if (teamsLoaded) setLoading(false);
         });
