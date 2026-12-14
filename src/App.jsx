@@ -17,6 +17,8 @@ import Leyendas from './pages/Leyendas';
 
 import WinnerPopup from './components/WinnerPopup';
 import VotingTimer from './components/VotingTimer';
+import Footer from './components/Footer';
+import Privacidad from './pages/Privacidad';
 
 // Wrapper for the Home page content
 const Home = () => (
@@ -47,7 +49,9 @@ function App() {
           <Route path="/totm" element={<Totm />} />
           <Route path="/leyendas" element={<Leyendas />} />
           <Route path="/votar" element={<Votar />} />
+          <Route path="/privacidad" element={<Privacidad />} />
         </Routes>
+        <Footer />
       </div>
     </Router>
   );
